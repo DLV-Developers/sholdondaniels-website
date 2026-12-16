@@ -20,6 +20,7 @@
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="criminal-defense.html">Criminal Defense</a>
+        <a href="blog.html">Blog</a>
         <a href="faqs.html">FAQs</a>
         <a href="contact.html">Contact</a>
         <a href="https://calendar.app.google/E6PrfXS74Cbohg2K8" class="btn-navy" target="_blank">Schedule a Consultation</a>
@@ -27,7 +28,7 @@
     </div>
   </header>
 
-  <section class="hero">
+  <section class="hero fade-in">
     <div class="container">
       <div class="logo-stack" style="text-align:left; margin-bottom:20px;">
         <div>ATTORNEY</div>
@@ -43,7 +44,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="fade-in">
     <div class="container">
       <h2>ATTORNEY SHOLDON DANIELS, PLLC</h2>
       <p>As a leading criminal defense lawyer serving Dallas, Collin, Grayson, Denton, Tarrant, and Rockwall Counties, Attorney Sholdon Daniels is committed to providing clients with strategic and effective legal services that win. If you're facing an indictment or criminal charges in these areas, don't let the criminal justice system railroad you. The search for the best criminal lawyer in Dallas is a daunting one. But, Attorney Sholdon Daniels will gladly help you fight back and protect your rights when it comes to clearing your name and reputation in court.</p>
@@ -58,7 +59,7 @@
     </div>
   </section>
 
-  <section style="background:#f9f9f9;">
+  <section class="fade-in" style="background:#f9f9f9;">
     <div class="container">
       <h2>WHAT YOU CAN EXPECT AT YOUR CRIMINAL DEFENSE CONSULTATION</h2>
       <p>When you schedule a criminal defense consultation with Attorney Sholdon Daniels, you can expect comprehensive guidance and support.</p>
@@ -72,7 +73,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="fade-in">
     <div class="container">
       <h2>LEARN MORE ABOUT ATTORNEY SHOLDON DANIELS, PLLC</h2>
       <h3>A trusted Criminal Defense Lawyer, Business Attorney, and CEO</h3>
@@ -83,7 +84,7 @@
     </div>
   </section>
 
-  <section style="background:#f9f9f9;">
+  <section class="fade-in" style="background:#f9f9f9;">
     <div class="container">
       <h2>CRIMINAL DEFENSE</h2>
       <h3>Innocent Until Proven Guilty</h3>
@@ -92,7 +93,7 @@
     </div>
   </section>
 
-  <section>
+  <section class="fade-in">
     <div class="container">
       <h2>DEFENDING YOUR FREEDOM</h2>
       <p>ATTORNEY SHOLDON DANIELS provides clients with strategic and effective legal services that win, including:</p>
@@ -105,7 +106,7 @@
     </div>
   </section>
 
-  <section style="background:#f0f4ff; text-align:center;">
+  <section class="fade-in" style="background:#f0f4ff; text-align:center;">
     <div class="container">
       <h2>Arrested or Indicted in Texas? Need help with your business or idea?</h2>
       <p>Reach Out to Attorney Sholdon Daniels PLLC today.</p>
@@ -126,5 +127,16 @@
       <p style="margin-top:20px; opacity:0.85;">Client Focused. Results Driven. Since 2014.</p>
     </div>
   </footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll(".fade-in, .fade-in-left, .fade-in-right").forEach(el => observer.observe(el));
+</script>
 </body>
 </html>
